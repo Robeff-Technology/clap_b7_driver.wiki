@@ -1,0 +1,1 @@
+Uprecise interface has an interface that sends command and display data in the connected Clap-B7 board.
